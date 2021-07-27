@@ -1,7 +1,7 @@
 # Table of Contents
 * **Introduzione**
 * **Installazione**
-  - _[Aggiornamenti](/wiki/Aggiornamenti)_
+  - _[Aggiornamenti](https://github.com/LukeSavefrogs/ICTSM-Maximo-Automation/wiki/Aggiornamenti)_
 * **Utilizzo**
   - Guide script
   - Credenziali
