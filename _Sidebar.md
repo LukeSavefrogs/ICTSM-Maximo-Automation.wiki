@@ -1,7 +1,7 @@
 # Table of Contents
 * **Introduzione**
 * **Installazione**
-  - _[Aggiornamenti](../Aggiornamenti)_
+  - _[Aggiornamenti](/wiki/Aggiornamenti)_
 * **Utilizzo**
   - Guide script
   - Credenziali
