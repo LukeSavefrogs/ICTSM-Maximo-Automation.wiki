@@ -16,9 +16,3 @@ In questa Wiki troverai tutte le informazioni che ti servono per utilizzare i va
 <img alt="PICO" src="https://www.topolino.it/wp-content/uploads/2019/12/picodepaperisintera.png" height="200px"/>
 </p>
 <hr/>
-
-# Introduzione
-Questo progetto mira all'**automatizzazione** di specifiche procedure del **Team ICTSM Trenitalia**, in modo da velocizzarne l'esecuzione.
-
-Il core è formato da una [libreria in Python](https://github.com/LukeSavefrogs/maximo-gui-connector) di mia creazione e ogni script crea un file di log con lo stesso nome in cui vengono salvate informazioni utili.
-
