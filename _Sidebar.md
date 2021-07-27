@@ -1,7 +1,7 @@
 # Table of Contents
 * **Introduzione**
 * **Installazione**
-  - Aggiornamenti
+  - _[Aggiornamenti](../Aggiornamenti)_
 * **Utilizzo**
   - Guide script
   - Credenziali
